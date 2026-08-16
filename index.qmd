@@ -1,0 +1,37 @@
+---
+title: "OACP - GSA-Part 3 - Google Shopping Ads Certification Exam"
+author: "Kayla Cortez"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: false
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# Screenshot, certificate, or proof showing completion of the Google Shopping Ads Certification assessment
+
+![](shoppingadsAI.png)
+
+# 400–600 word final application summary
+
+Address the following questions:
+
+1. What are the three most useful concepts you learned from the Google Shopping Ads certification process?
+2. How did the certification help you understand CPP Farm Store’s omnichannel opportunities?
+3. How did you personally apply this knowledge to your group project?
+4. What part of Shopping Ads or retail media do you now feel more confident discussing professionally?
+5. How could you describe this certification or skill on your resume or LinkedIn profile?
+
+The most useful concepts that I have learned through the Google Shopping Ads certification process is that the omnihchannel customer journey which provides an understanding of how they go from the awareness stage to convert. This certification module highlighted the importance of reducing friction is important and being able to meet them online and offline (in-store) touchpoints. It also helps prepare and provide understanding that accurate information is important for Google Merchant Center to generate shopping ads. This is because it can also impact trust of the customer if product information such as product title, image, price, and availability is inaccurate. This can also lead to getting the item rejected and Google Merchant Center account suspended. It also helped understand Performance Max and how it uses Google AI to optimize campaigns to expand reach through Google channels.
+
+Having all of this information helps understand CPP Farm Store's omnichannel opportunities by analyzing what existing channels they currently have, current state of the website, and their needs which creating the gift basket customization form. CPP Farm Store has a well established following on Facebook and Instagram which provides the opportunity to introduce the baskets to existing customers and direct them to the website. Then they can transition to Google Shopping and using Performance max to expand reach beyond their current customers. This is where Google can help reah potential customers across digital touchpoints. I applied my knowledge to the group project by providing recommendations that are realistic for the client as of right now. It is different to recommend $0 initial paid media rather than going straight to google Ads. Based on the in person meetings, the main business objective is to create accessibility for the form. They have established that they have consistent orders and have fostered long term customer relationship. Which is why the approach focuses on using existing social media platforms, analyze reach and engagement for the platforms, connect to GA4 for the website (include UTM links), and monitor website traffic with customer behavior. The findings can justify paid expansion nd provide proper paid budget through Performance max.
+
+The part of Shopping Ads that I feel more confident in is that I was able to gain a better understanding between Performance Max and Standard shopping. Along with the important of product data matters which can impact customer trust and violate Google's mission.
+
+A way to describe this skill on a resume or linkedin would be developing an understanding of Google Shopping Ads, Merchant Center, omnichannel strategy to support campaign goals and opportunities to optimize campaign accordingly.
